@@ -185,7 +185,7 @@
               {
                 text: $t('about.sponsor'),
                 icon: $globals.icons.heart,
-                href: 'https://github.com/sponsors/hay-kot',
+                href: 'https://github.com/raoabdulrafay05/cloudproject_1',
               },
               {
                 text: $t('about.github'),
